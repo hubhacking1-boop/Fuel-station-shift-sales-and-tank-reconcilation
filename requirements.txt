@@ -1,0 +1,5 @@
+# Fuel Station Shift Sales & Tank Reconciliation
+# No external libraries required.
+# This application uses only the Python standard library:
+#   tkinter, json, csv, uuid, datetime, os, shutil
+# Python 3.8+

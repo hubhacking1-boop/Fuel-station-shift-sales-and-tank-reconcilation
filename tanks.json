@@ -1,0 +1,62 @@
+[
+    {
+        "tank_id": "TK001",
+        "fuel_type": "Petrol",
+        "date": "2026-12-10",
+        "opening_stock": 5000.0,
+        "fuel_received": 2000.0,
+        "fuel_sold": 255.0,
+        "expected_closing_stock": 6745.0,
+        "available_stock": 6745.0,
+        "actual_closing_stock": 4245.0,
+        "updated_at": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "tank_id": "TK002",
+        "fuel_type": "Diesel",
+        "date": "2026-12-10",
+        "opening_stock": 3000.0,
+        "fuel_received": 1000.0,
+        "fuel_sold": 140.0,
+        "expected_closing_stock": 3860.0,
+        "available_stock": 3860.0,
+        "actual_closing_stock": 3850.0,
+        "updated_at": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "tank_id": "TK003",
+        "fuel_type": "Petrol",
+        "date": "2026-12-11",
+        "opening_stock": 4245.0,
+        "fuel_received": 1500.0,
+        "fuel_sold": 260.0,
+        "expected_closing_stock": 5485.0,
+        "available_stock": 5485.0,
+        "actual_closing_stock": null,
+        "updated_at": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "tank_id": "TK004",
+        "fuel_type": "Diesel",
+        "date": "2026-12-11",
+        "opening_stock": 3850.0,
+        "fuel_received": 800.0,
+        "fuel_sold": 160.0,
+        "expected_closing_stock": 4490.0,
+        "available_stock": 4490.0,
+        "actual_closing_stock": null,
+        "updated_at": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "tank_id": "9fcfef405c0e",
+        "fuel_type": "Petrol",
+        "date": "2026-12-14",
+        "opening_stock": 0.0,
+        "fuel_received": 4567.0,
+        "fuel_sold": 34.0,
+        "expected_closing_stock": 4533.0,
+        "available_stock": 4533.0,
+        "actual_closing_stock": 4655.0,
+        "updated_at": "2026-12-14T21:19:42.456364"
+    }
+]

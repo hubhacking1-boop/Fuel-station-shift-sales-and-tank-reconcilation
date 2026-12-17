@@ -1,0 +1,92 @@
+[
+    {
+        "sale_id": "SL001",
+        "shift_id": "SH001",
+        "fuel_type": "Petrol",
+        "liters": 120.0,
+        "price_per_liter": 265.0,
+        "total_sales": 31800.0,
+        "date": "2026-12-10",
+        "timestamp": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "sale_id": "SL002",
+        "shift_id": "SH001",
+        "fuel_type": "Diesel",
+        "liters": 80.0,
+        "price_per_liter": 220.0,
+        "total_sales": 17600.0,
+        "date": "2026-12-10",
+        "timestamp": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "sale_id": "SL003",
+        "shift_id": "SH002",
+        "fuel_type": "Petrol",
+        "liters": 95.0,
+        "price_per_liter": 265.0,
+        "total_sales": 25175.0,
+        "date": "2026-12-10",
+        "timestamp": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "sale_id": "SL004",
+        "shift_id": "SH002",
+        "fuel_type": "Diesel",
+        "liters": 60.0,
+        "price_per_liter": 220.0,
+        "total_sales": 13200.0,
+        "date": "2026-12-10",
+        "timestamp": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "sale_id": "SL005",
+        "shift_id": "SH003",
+        "fuel_type": "Petrol",
+        "liters": 40.0,
+        "price_per_liter": 265.0,
+        "total_sales": 10600.0,
+        "date": "2026-12-10",
+        "timestamp": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "sale_id": "SL006",
+        "shift_id": "SH004",
+        "fuel_type": "Petrol",
+        "liters": 150.0,
+        "price_per_liter": 270.0,
+        "total_sales": 40500.0,
+        "date": "2026-12-11",
+        "timestamp": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "sale_id": "SL007",
+        "shift_id": "SH004",
+        "fuel_type": "Diesel",
+        "liters": 100.0,
+        "price_per_liter": 225.0,
+        "total_sales": 22500.0,
+        "date": "2026-12-11",
+        "timestamp": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "sale_id": "SL008",
+        "shift_id": "SH005",
+        "fuel_type": "Petrol",
+        "liters": 110.0,
+        "price_per_liter": 270.0,
+        "total_sales": 29700.0,
+        "date": "2026-12-11",
+        "timestamp": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "sale_id": "ba4e58deb704",
+        "shift_id": "SH005",
+        "fuel_type": "Petrol",
+        "liters": 34.0,
+        "price_per_liter": 312.0,
+        "total_sales": 10608.0,
+        "date": "2026-12-14",
+        "timestamp": "2026-12-14T20:30:56.726865"
+    }
+]

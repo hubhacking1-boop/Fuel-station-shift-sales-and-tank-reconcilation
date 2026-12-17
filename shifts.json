@@ -1,0 +1,93 @@
+[
+    {
+        "shift_id": "SH001",
+        "shift_type": "Morning",
+        "employee_name": "John Doe",
+        "date": "2026-12-10",
+        "status": "Closed",
+        "opening_stock": null,
+        "fuel_received": null,
+        "fuel_sold": null,
+        "actual_closing_stock": null,
+        "created_at": "2026-12-14T18:59:34.768052",
+        "closed_at": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "shift_id": "SH002",
+        "shift_type": "Evening",
+        "employee_name": "Ali Khan",
+        "date": "2026-12-10",
+        "status": "Closed",
+        "opening_stock": null,
+        "fuel_received": null,
+        "fuel_sold": null,
+        "actual_closing_stock": null,
+        "created_at": "2026-12-14T18:59:34.768052",
+        "closed_at": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "shift_id": "SH003",
+        "shift_type": "Night",
+        "employee_name": "Sara Ahmed",
+        "date": "2026-12-10",
+        "status": "Closed",
+        "opening_stock": null,
+        "fuel_received": null,
+        "fuel_sold": null,
+        "actual_closing_stock": null,
+        "created_at": "2026-12-14T18:59:34.768052",
+        "closed_at": "2026-12-14T18:59:34.768052"
+    },
+    {
+        "shift_id": "SH004",
+        "shift_type": "Morning",
+        "employee_name": "John Doe",
+        "date": "2026-12-11",
+        "status": "Closed",
+        "opening_stock": null,
+        "fuel_received": null,
+        "fuel_sold": null,
+        "actual_closing_stock": null,
+        "created_at": "2026-12-14T18:59:34.768052",
+        "closed_at": "2026-12-14T20:38:35.317350"
+    },
+    {
+        "shift_id": "SH005",
+        "shift_type": "Evening",
+        "employee_name": "Ali Khan",
+        "date": "2026-12-11",
+        "status": "Open",
+        "opening_stock": null,
+        "fuel_received": null,
+        "fuel_sold": null,
+        "actual_closing_stock": null,
+        "created_at": "2026-12-14T18:59:34.768052",
+        "closed_at": null
+    },
+    {
+        "shift_id": "58ebe1dab374",
+        "shift_type": "Morning",
+        "employee_name": "SH003",
+        "date": "2026-12-14",
+        "status": "Open",
+        "opening_stock": null,
+        "fuel_received": null,
+        "fuel_sold": null,
+        "actual_closing_stock": null,
+        "created_at": "2026-12-14T21:09:40.870065",
+        "closed_at": null
+    },
+    {
+        "shift_id": "afd482821a5c",
+        "shift_type": "Evening",
+        "employee_name": "Sara Ahmad",
+        "date": "2026-12-14",
+        "status": "Open",
+        "opening_stock": null,
+        "fuel_received": null,
+        "fuel_sold": null,
+        "actual_closing_stock": null,
+        "created_at": "2026-12-14T21:10:27.063629",
+        "closed_at": null
+    }
+]
